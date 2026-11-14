@@ -1,0 +1,14 @@
+{
+  "name": "bulk-email-list-cleaner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Check an email list for malformed addresses, dead domains, domains with no mail server, disposable providers and typos like gmial.com (with a suggested fix). Cheap enough to run on every list.",
+  "scripts": {
+    "start": "node example.mjs"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.0"
+  },
+  "license": "MIT"
+}
